@@ -3,7 +3,7 @@ const destinations = [
  {name:'Hitomi’s cottage',label:'Hitomi’s',x:21,y:76,roof:'#ff9498',wall:'#fff8df',door:'#88d7b1'},
  {name:'Village shop',label:'Shop',x:75,y:84,roof:'#73d6bc',wall:'#fff4cc',door:'#f58968',shop:true}
 ]
-function drawing({label,roof,wall,door,shop},inside=false){
+function drawing({label,roof,wall,door,shop}){
  const windowAt=x=>`<g transform="translate(${x} 100)">
  <path fill="#fff" d="M0 1L50 0 51 44 0 45Z"/>
  <path class="pane" fill="#c8effe" d="M4 5L46 4 47 40 4 41Z"/>
@@ -14,26 +14,15 @@ function drawing({label,roof,wall,door,shop},inside=false){
  <path fill="#ff85ad" d="M-5 -15C-15 -28 0 -28 0 -21C9 -32 16 -18 7 -16C21 -9 8 -1 3 -10C-2 3 -11 -6 -6 -11C-18 -8 -15 -21 -5 -15Z"/>
  <circle cy="-15" r="4" fill="#ffdb54"/><path fill="#e5895d" d="M-13 12H14L10 34H-8Z"/></g>`
  const awning=Array.from({length:10},(_,j)=>`<path transform="translate(${10+22*j} 74)" fill="${j%2?'#fffaf0':'#ff8065'}" d="M0 0H22V18Q11 31 0 18Z"/>`).join('')
- const stock=Array.from({length:6},(_,j)=>`<g transform="translate(${30+j%3*24} ${99+Math.floor(j/3)*23})"><path fill="${['#ffa9c0','#a5dfdf','#fee290'][j%3]}" d="M0 0H18V16H0Z"/><path d="M9 0V16M0 6H18"/></g>`).join('')
- return `<svg aria-hidden="true" viewBox="0 0 240 190" class="${inside?'inside':'front'}">
+ return `<svg aria-hidden="true" viewBox="0 0 240 190" class="front">
  <path fill="${wall}" d="M14 70L224 66 226 181 15 183Z"/>
  <path fill="${roof}" d="M4 78L39 17 198 13 236 75 147 77Z"/>
  <path stroke="#fff" opacity=".45" d="M28 54L45 24 111 22M186 21L196 20 217 55"/>
  <text x="120" y="55" text-anchor="middle" transform="rotate(-2 120 50)">${label}</text>
- ${inside?`<path fill="#ffdfae" d="M16 146L224 144 225 181 16 182Z"/>
- <ellipse cx="120" cy="167" rx="63" ry="12" fill="${roof}"/>
- <ellipse cx="120" cy="167" rx="48" ry="8" fill="#fff1b0"/>
- ${shop?`<path fill="#dcaa78" d="M24 90H103V147H24Z"/>${stock}<path d="M24 117H103"/>
- <path fill="#f3b771" d="M151 124H216V155H151Z"/><path fill="#9dd9cf" d="M167 124L171 104H199L204 124Z"/><path d="M178 111H193M174 117H196"/>`:
- `<g transform="translate(5 -12)">${windowAt(90)}</g>
- <path fill="#efabbe" d="M26 145V109Q55 87 80 109V143Z"/>
- <path fill="#ffd0da" d="M23 148V123Q31 116 37 125V133H69V124Q78 116 84 123V148Z"/>
- <path fill="#d59159" d="M164 123H212V149H164Z"/><path d="M164 136H212M186 129H190M186 142H190"/>
- <path fill="#ffe87b" d="M173 111L180 91H196L203 111Z"/><path d="M188 111V122"/>`}`:
- `${windowAt(28)}${windowAt(161)}
+${windowAt(28)}${windowAt(161)}
  <path fill="#513439" d="M92 182L93 95 147 94 148 181Z"/>
  <g class="door"><path fill="${door}" d="M92 182L93 95 147 94 148 181Z"/><circle fill="#ffdb4c" cx="137" cy="142" r="4"/></g>
- ${shop?awning:flowers(52)+flowers(186)}`}
+ ${shop?awning:flowers(52)+flowers(186)}
  </svg>`
 }
 document.body.insertAdjacentHTML('beforeend',`
@@ -69,6 +58,7 @@ for(const dest of destinations){
     return {a,b,u,v,from,end:distance}
    })
   })
+  if(dest.shop&&!inventory){inventory=featured().catch(()=>null)}
   visit={dest,house,routes,start:performance.now(),x,y,zoom}
   document.body.classList.add('travelling')
   $('main').inert=true
@@ -109,11 +99,12 @@ function travel(now){
  if(elapsed>duration-480)house.classList.add('enter')
  if(elapsed<duration+530)return
  v.inside=true
- stage.innerHTML=drawing(dest,true)+drawing(dest)
+ stage.innerHTML=drawing(dest)
+ furnish(dest)
  room.ariaLabel=dest.name
  friends.forEach(({b},n)=>{
   const copy=b.cloneNode(true)
-  copy.style.cssText='left:'+(n?62:39)+'%;top:89%'
+  copy.style.cssText='left:'+(n?58:41)+'%;top:97%'
   copy.firstChild.style.backgroundPosition='0% '+200/7+'%'
   copy.onclick=()=>{
    stage.querySelectorAll('.talk').forEach(t=>t.remove())
@@ -142,7 +133,19 @@ function leave(){
  friends.forEach(({b})=>b.style.scale='')
  size(v.zoom);pan(v.x,v.y)
 }
+function returnToMap(){
+ if(!visit||visit.closing)return
+ if(paused){room.close();return}
+ visit.closing=true
+ const a=visit.house.getBoundingClientRect(),b=stage.getBoundingClientRect()
+ stage.querySelector('.front').animate([{transform:'rotateY(-112deg)',opacity:0},{transform:'none',opacity:1}],{duration:300,fill:'forwards'})
+ stage.animate([{transform:'none'},{transform:`translate(${a.x+a.width/2-b.x-b.width/2}px,${a.y+a.height/2-b.y-b.height/2}px) scale(${a.width/b.width})`}],{delay:300,duration:330,fill:'forwards'}).onfinish=()=>{
+  room.close()
+  stage.getAnimations().forEach(a=>a.cancel())
+ }
+}
+room.oncancel=room.querySelector('form').onsubmit=e=>{e.preventDefault();returnToMap()}
 room.onclose=leave
-room.onclick=e=>{if(e.target===room)room.close()}
+room.onclick=e=>{if(e.target===room)returnToMap()}
 addEventListener('keydown',e=>{if(e.key==='Escape'&&visit&&!room.open)leave()})
 animate(0)

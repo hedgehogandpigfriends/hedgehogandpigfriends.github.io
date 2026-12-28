@@ -26,3 +26,43 @@
 .paused .stage *{animation:none!important}
 .paused .front{display:none}
 .paused .door{transition:none}
+.stage{container-type:inline-size}
+.stage .front{z-index:6;pointer-events:none}
+.stage .friend{width:15%;height:15cqw}
+.stage .friend .talk{font-size:clamp(13px,3cqw,21px)}
+.interior{position:absolute;inset:2% 2% 1%;background:#fff3d7;border:solid .65cqw #402c40;border-radius:5cqw 5cqw 2cqw 2cqw;box-shadow:inset 0 0 0 1cqw #f1b274,0 1cqw #583732;overflow:hidden}
+.interior button,.interior a{font-size:clamp(13px,3.1cqw,26px);font-weight:600}
+.area{position:absolute;width:48%;height:29%;border-radius:0;border:0;box-shadow:inset 0 -.8cqw #a46139,inset 0 -1.7cqw #e4a664;display:flex;justify-content:center;gap:1cqw}
+.area span{text-align:left}
+.area small{font-size:.76em;display:block;font-weight:400}
+.area:hover,.area:focus-visible{scale:1;filter:brightness(1.04);outline-offset:-4px}
+.stage .area svg{position:static;width:39%;height:80%;stroke-width:1.65;filter:none}
+.area0{left:2%;width:96%;top:1%;height:18%;background:#ffa29e;border-radius:4cqw 4cqw 0 0}
+.area0 svg,.area5 svg{max-width:20%}
+.area0 span,.area5 span{display:flex;gap:1.5cqw;align-items:center}
+.area1,.area3{left:2%}
+.area2,.area4{left:50%;border-left:.7cqw solid #a46139}
+.area1,.area2{top:19%;background:#e2dbff}
+.area2{background:#ffe5ad}
+.area3,.area4{top:48%;background:#bcebe2}
+.area4{background:#ffd6cc}
+.area5{left:2%;width:30%;top:79%;height:18%;background:#ceea91;border-radius:2cqw}
+.area5 small{display:none}
+.exit{position:absolute;right:6%;bottom:1%;width:13%;height:20%;background:#9cdcc6;border:.6cqw solid #402c40;border-radius:5cqw 5cqw 0 0;box-shadow:none}
+.exit:after{content:'';position:absolute;width:1.5cqw;height:1.5cqw;background:#ffdc59;border:.3cqw solid;border-radius:100%;right:7%;bottom:16%}
+.boutique{background:#ffe8be}
+.shelves{position:absolute;inset:2% 2% 35%;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:1.4cqw;padding:1cqw 1.5cqw;background:linear-gradient(#fff7e6 46%,#d09568 46% 50%,#fff7e6 50% 96%,#d09568 96%);border-radius:3cqw 3cqw 0 0}
+.shelves a{display:flex;flex-direction:column;justify-content:center;gap:0;background:transparent;text-align:center;padding:0;margin:0 0 1cqw;min-height:0;font-size:clamp(10px,2.15cqw,18px);line-height:1.02}
+.shelves a:hover{background:#ffe487}
+.shelves img{flex:1;min-height:0;width:100%;object-fit:contain;mix-blend-mode:multiply}
+.till{position:absolute;left:4%;right:4%;top:65%;height:14%;display:flex;justify-content:space-between;align-items:center}
+.till button{height:10cqw;width:13cqw;min-height:34px;font-size:5cqw;border-width:2px;box-shadow:0 2px}
+.till a{margin:0;padding:1cqw 3cqw;gap:2cqw;background:#99dccc;border:.5cqw solid;box-shadow:0 .6cqw #402c40}
+.till a:after{content:attr(data-page);font-size:.82em}
+.book,.paints{display:flex;align-items:center;justify-content:space-around;gap:5px;margin:10px 0}
+.book div{width:min(58%,40vh);overflow:hidden;aspect-ratio:1;background:repeating-linear-gradient(#fffdf7 0 23px,#cbe1eb 24px)}
+.book i{display:block;width:143%;height:143%;margin:-28% -21%;background-size:800% 800%}
+#list canvas{display:block;width:100%;touch-action:none;background:white;border:2px dashed #c3a88b;border-radius:12px;cursor:crosshair}
+.paints button{width:clamp(30px,10vw,44px);height:auto;aspect-ratio:1;font-size:14px;border-width:2px}
+.paints [aria-pressed=true]{outline:3px solid #5474cc;outline-offset:3px}
+@media(max-aspect-ratio:4/5){.stage{aspect-ratio:1/1.1}.stage .area:not(.area0,.area5){flex-direction:column;gap:0}.stage .area svg{height:53%}.area span{text-align:center}.area small{font-size:12px}.area5 svg{display:none}.stage .friend{width:18%;height:18cqw}.shelves a{font-size:12px}}

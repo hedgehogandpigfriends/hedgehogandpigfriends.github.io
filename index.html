@@ -62,7 +62,7 @@ h1{font-size:clamp(18px,5.7vw,26px)}#zoom{gap:5px}
 }
 @media(max-width:370px){#all svg,#hint svg{display:none}}
 </style>
-<link rel="stylesheet" href="visit.css">
+<link rel="stylesheet" href="visit.css?v=4e">
 <main aria-label="Hedgey Hog Village"><div id="map"></div></main>
 <header><h1>Hedgehog <span><small>and</small> Pig Friends</span></h1>
 <button id="light"></button><button id="all">Episodes</button></header>
@@ -99,7 +99,7 @@ function show(title,stories){
  dialog.showModal();dialog.scrollTop=0
 }
 dialog.querySelector('button').onclick=()=>dialog.close()
-dialog.onclick=e=>{const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close()}
+dialog.onclick=e=>{const r=dialog.getBoundingClientRect();if(e.target===dialog&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))dialog.close()}
 $('#all').insertAdjacentHTML('afterbegin',svg('play'))
 $('#all').onclick=()=>show('All episodes & songs',groups.flatMap(g=>g[5]))
 function place(tag,cls,x,y){
@@ -214,7 +214,8 @@ function animate(now){
 $('#hint').insertAdjacentHTML('afterbegin',svg('star'))
 if(w>innerWidth+50)$('#hint').textContent='Swipe to explore • Tap a pin'
 </script>
-<script src="visit.js"></script>
+<script src="rooms.js"></script>
+<script src="visit.js?v=4e"></script>
 </html>
 
 <!--
