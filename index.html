@@ -145,9 +145,48 @@ map.onpointerup=map.onpointercancel=()=>drag=null
 map.addEventListener('click',e=>{if(moved&&e.detail)e.stopImmediatePropagation()},true)
 map.onfocusin=e=>{if(e.target.matches(':focus-visible'))pan(innerWidth/2-e.target.offsetLeft,innerHeight/2-e.target.offsetTop)}
 onkeydown=e=>{if(!dialog.open&&e.key.startsWith('Arrow'))pan(x+({ArrowLeft:90,ArrowRight:-90}[e.key]||0),y+({ArrowUp:90,ArrowDown:-90}[e.key]||0))}
+// Back the enclosed paper shapes with cream, leaving the outer quill edges transparent.
+async function backHitomi(sprite,source){
+ const sheet=new Image()
+ sheet.src=source
+ await sheet.decode()
+ const canvas=document.createElement('canvas')
+ canvas.width=sheet.width;canvas.height=sheet.height
+ const ctx=canvas.getContext('2d')
+ ctx.drawImage(sheet,0,0)
+ const side=sheet.width/8, height=Math.round(side*0.91)
+ for(let row=0;row<3;row++)for(let col=0;col<(row===2?1:8);col++){
+  const x=col*side,y=row*side
+  const frame=ctx.getImageData(x,y,side,height),d=frame.data
+  const n=side*height,outside=new Uint8Array(n),queue=new Int32Array(n)
+  let end=0
+  function visit(p){
+   if(!outside[p]&&d[4*p+3]<24){outside[p]=1;queue[end++]=p}
+  }
+  for(let j=0;j<side;j++){visit(j);visit(n-side+j)}
+  for(let j=0;j<end;j++){
+   const p=queue[j]
+   if(p%side)visit(p-1)
+   if(p%side<side-1)visit(p+1)
+   if(p>=side)visit(p-side)
+   if(p<n-side)visit(p+side)
+  }
+  for(let p=0;p<n;p++){
+   if(outside[p]||outside[p-1]||outside[p+1]||outside[p-side]||outside[p+side])continue
+   const k=4*p,a=d[k+3]/255
+   d[k]=d[k]*a+255*(1-a)
+   d[k+1]=d[k+1]*a+250*(1-a)
+   d[k+2]=d[k+2]*a+226*(1-a)
+   d[k+3]=255
+  }
+  ctx.putImageData(frame,x,y)
+ }
+ sprite.style.backgroundImage='url('+canvas.toDataURL()+')'
+}
 function actor(name,file,left,top,lines){
  const b=place('button','friend',left,top);b.ariaLabel=name
  b.innerHTML='<i></i>';const i=b.firstChild;i.style.backgroundImage='url('+file+')'
+ if(name==="Hitomi")backHitomi(i,file)
  let timer,count=0
  b.onclick=()=>{
  clearTimeout(timer);document.querySelectorAll('.talk').forEach(t=>t.remove())
