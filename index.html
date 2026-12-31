@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+<head>
 <meta charset="utf-8">
 <meta name="google-site-verification" content="-5H-EDNVmRB2ZNt_5KW9obbyE-10k6ZC9rJ58eRdGkI" />
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -112,6 +113,8 @@ h1{font-size:clamp(18px,5.7vw,26px)}#zoom{gap:5px}
 @media(max-width:370px){#all svg,#hint svg{display:none}}
 </style>
 <link rel="stylesheet" href="visit.css?v=4e">
+</head>
+<body>
 <main aria-label="Hedgey Hog Village"><div id="map"></div></main>
 <header><h1>Hedgehog <span><small>and</small> Pig Friends</span></h1>
 <button id="light"></button><button id="all">Episodes</button></header>
@@ -265,6 +268,7 @@ if(w>innerWidth+50)$('#hint').textContent='Swipe to explore • Tap a pin'
 </script>
 <script src="rooms.js"></script>
 <script src="visit.js?v=4e"></script>
+</body>
 </html>
 
 <!--
