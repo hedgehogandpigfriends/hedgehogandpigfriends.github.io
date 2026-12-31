@@ -15,13 +15,18 @@
 .stage .friend{width:25%;animation:appear .35s 1s both}
 @keyframes appear{from{opacity:0;transform:translateY(6%)}}
 #room form{display:flex;justify-content:center;margin:8px auto}
-#room form button,#places button{width:auto;padding:0 15px;height:42px}
-#places{display:none}
-@media(max-aspect-ratio: 3/2){
- #places{position:fixed;top:76px;left:12px;display:flex;gap:8px}
- #places button{font-size:16px;height:36px;border-width:2px}
-}
-@media(max-height:480px){#places{top:70px}#room{width:min(94vw,97dvh)}}
+#room form button{width:auto;padding:0 15px;height:42px}
+#places{position:fixed;inset:0;pointer-events:none;z-index:4}
+.edge-arrow{position:fixed;left:0;top:0;width:auto;height:32px;padding:0 9px 0 6px;display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:600;line-height:1;white-space:nowrap;background:#fffcef;color:#402c40;border:2.5px solid #402c40;border-radius:999px;box-shadow:0 3px #402c40,0 5px 10px #43202424;opacity:0;pointer-events:none;scale:1!important;transform:translate(-50%,-50%) scale(.86);transition:opacity .32s ease,transform .32s ease}
+.edge-arrow.is-right{flex-direction:row-reverse;padding:0 6px 0 9px}
+.edge-arrow.is-visible{opacity:1;pointer-events:auto;transform:translate(-50%,-50%) scale(1)}
+.edge-arrow.is-visible:hover{transform:translate(-50%,-50%) scale(1.07)}
+.edge-arrow.is-visible:active{transform:translate(-50%,-50%) scale(.95)}
+.edge-arrow .arrow-badge{width:20px;height:20px;border-radius:50%;background:var(--accent,#ff9498);border:1.8px solid #402c40;display:grid;place-items:center;flex:none}
+.edge-arrow svg{width:12px;height:12px;fill:none;stroke:#402c40;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+@media(min-width:700px){.edge-arrow{height:34px;font-size:14px;padding:0 10px 0 6px}.edge-arrow.is-right{padding:0 6px 0 10px}.edge-arrow .arrow-badge{width:22px;height:22px}}
+@media(prefers-reduced-motion:reduce){.edge-arrow{transition:opacity .2s ease;transform:translate(-50%,-50%)}.edge-arrow.is-visible,.edge-arrow.is-visible:hover,.edge-arrow.is-visible:active{transform:translate(-50%,-50%)}}
+@media(max-height:480px){#room{width:min(94vw,97dvh)}}
 .travelling #map,.travelling #zoom,.travelling #places,.travelling #all{pointer-events:none}
 .paused .stage *{animation:none!important}
 .paused .front{display:none}

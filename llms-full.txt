@@ -1,0 +1,113 @@
+# Hedgehog and Pig Friends™ — Full Reference
+
+> Hedgehog and Pig Friends™ is a hand-drawn crayon and watercolor animated world created by Pandu Sastrowardoyo, set in the world of Storybook. It stars Hitomi the Hedgey Hog and Grön the Rogue Pig (a French pig) alongside Hedgey Mama, Capybara Dad, and their village friends.
+
+## Official Sites & Links
+- Website (Interactive Hedgey Hog Village): https://hedgehogandpigfriends.com/
+- Text-only Guide & Directory: https://hedgehogandpigfriends.com/about.html
+- YouTube Channel: https://www.youtube.com/@HedgehogAndPigFriends
+- Official Merchandise Shop: https://store.hedgehogandpigfriends.com/
+- Flipside Web Game (Classic 2D): https://game.hedgehogandpigfriends.com/
+- Flipside: Cubewalker (3D Web Game): https://game.hedgehogandpigfriends.com/cubewalker/
+- Flipside on Google Play (Android): https://play.google.com/store/apps/details?id=ai.agent1c.flipside
+- GIPHY: https://giphy.com/hedgehogandpigfriends
+- Animate Hitomi and Grön: https://decentricity.github.io/hitomigron/
+- Contact: hello@hedgehogandpigfriends.com
+
+## Hedgey Hog Village Places
+1. **Hitomi’s cottage**:
+   - Attic: Secret sketchbook and behind-the-scenes art.
+   - Bedroom: Bedtime stories and 3-hour ambient sleep music.
+   - Studio: Drawing canvas and link to Animate Hitomi and Grön.
+   - Living room: Watch all episodes and songs.
+   - Kitchen: Food stories (Pancake-time to Bedtime, Pizza Party).
+   - Garden: Outdoor adventures and travel stories.
+2. **Village shop**: Curated shelf of official Hedgehog and Pig Friends™ illustrated merchandise linking to https://store.hedgehogandpigfriends.com/.
+3. **Official Game (Flipside)**: Interactive cube linking to the web game and the free Android app on Google Play.
+
+## Official Game: Flipside
+- **Tagline**: Flip your enemies into frens!
+- **Made by**: Decentricity (Pandu Sastrowardoyo) and Jean-Daniel Gauthier.
+- **Platforms**:
+  - Web (Classic 2D): https://game.hedgehogandpigfriends.com/
+  - Web (3D Cubewalker): https://game.hedgehogandpigfriends.com/cubewalker/
+  - Android (Google Play): https://play.google.com/store/apps/details?id=ai.agent1c.flipside — totally free, no ads, no data collected, and includes a story!
+- **Story**: Under Storybook rules, no one dies — they just get flipped. Hitomi the Hedgey Hog, a pocket-sized wizard wearing a magic hat called the Flipper, is searching for her mom after she was flipped to The Red. She teams up with her best fren, Grön the Rogue Pig, to flip Red-corrupted characters back to normal.
+- **How to Play**:
+  - Goal: Flip every unit to blue (CPU is red). Beat a level when everyone belongs to one side; the dungeon expands with more enemies on the next level.
+  - Tap a unit, then tap a highlighted tile or target to move or attack. Units block movement and line of sight. Step on inkwells to heal.
+  - **Tanks**: Melee attacks or destroy wall blocks.
+  - **Wizards**: Ranged attacks or create wall blocks.
+  - **Rogues**: Melee and ranged (arrow) attacks, and can scale/stand on wall blocks.
+  - **Healers**: Heal allies (+10% HP; cannot heal self).
+
+## YouTube Episodes & Songs (@HedgehogAndPigFriends)
+- **See You Next Year! Hitomi and Grön Welcome 2027** (1:01, 2026-12-30) — https://www.youtube.com/watch?v=1Slbb0gBM88
+  On New Year's Eve, Grön tells Hitomi, "See you next year!" and she gives him a picture of the two of them. Then a knock at the door brings a midnight surprise, and all their friends join in to say thank you for 2,000 subscribers.
+- **When Mama Was Little — Hedgey Mama's Birthday Surprise** (4:41, 2026-12-30) — https://www.youtube.com/watch?v=yNqUJgWM6k8
+  It's Hedgey Mama's birthday! Hitomi decorates the living room, Grön carries the cake, and Capybara Dad brings a very special present: Mama's old photo album, lovingly put back together page by page. Inside is a tiny purple hedgehog — Mama was little once!
+- **Live in the Park! Outdoor Concert Music Video ("A Year Ago")** (2:55, 2026-12-28) — https://www.youtube.com/watch?v=ithbEGIkybA
+  Grön takes the mic under the starry park lights with Hitomi dancing on stage, Baryo on acoustic guitar, and the DJ cat spinning beats for a cozy outdoor concert.
+- **Pancake-time to Bedtime** (1:20, 2026-12-26) — https://www.youtube.com/watch?v=xu6YybP2kjI
+  Hedgey Mama made too many pancakes, and little Hitomi brings the delicious little round things to Grön the pig and his cat.
+- **Ambient Sleep 3hrs — Under a Tree with Hedgehog and Pig Friends™ and Family** (3:00:01, 2026-12-26) — https://www.youtube.com/watch?v=7ZwLsXu9bYc
+  Three hours of gentle ambient sleep music. Hitomi sits on the grass beside her best friend, Grön the French pig, under a big tree with family.
+- **Jingle Bells! (Paperdoll Version)** (0:38, 2026-12-24) — https://www.youtube.com/watch?v=gwtAjANsw6I
+  Paperdoll holiday musical short featuring Hedgehog and Pig Friends™ and family.
+- **Merry Christmas from Hedgehog and Pig Friends™ and Family!** (0:54, 2026-12-23) — https://www.youtube.com/watch?v=pCsSNsz7hCE
+  Holiday greeting from Hedgehog and Pig Friends™ and family.
+- **Hitomi's Busy Day as a Hedgey Hog** (1:09, 2026-12-23) — https://www.youtube.com/watch?v=SG3DGVod53U
+  Follow Hitomi the Hedgey Hog through a busy day in Hedgey Hog Village.
+- **The Magical Big Feelings Jar** (1:25, 2026-12-21) — https://www.youtube.com/watch?v=ifUpA0-pLI4
+  Hitomi introduces Grön to the magical Big Feelings Jar.
+- **Frens Forever — Full Opening Theme and Behind the Scenes** (4:41, 2026-12-20) — https://www.youtube.com/watch?v=HigfIauDu7Q
+  A journey through the making of Hedgehog and Pig Friends™, featuring original drawings, drawing timelapses, hand-animated experiments, character studies, storyboards, and the full opening theme.
+- **A Scary Movie for Hedgehog and Pig Friends™ — Why Isn't Hitomi Scared?** (1:26, 2026-12-20) — https://www.youtube.com/watch?v=UjJf1wcrw4g
+  Hitomi and Grön watch a scary movie, and the little hedgey hog does not seem scared at all.
+- **Coming Home — Little Hedgehog Traveller Goes Home to Pig Best Friend** (1:38, 2026-12-19) — https://www.youtube.com/watch?v=mpYFy3DPso0
+  Hitomi returns home to reunite with her best friend Grön.
+- **Fishing Trip — Fish Are Too Smart These Days!** (0:59, 2026-12-18) — https://www.youtube.com/watch?v=sdWnZ0Lc06s
+  Hitomi and Grön go on a fishing trip together.
+- **The Moon in a Puddle** (0:45, 2026-12-17) — https://www.youtube.com/watch?v=42d-ulJrFFE
+  Hitomi and Grön find the moon reflected in a puddle.
+- **Animal Dance Party!** (0:15, 2026-12-16) — https://www.youtube.com/watch?v=G_Jd9lv8q2o
+  A short musical animal dance party with Hitomi, Grön, and friends.
+- **Little Hedgehog Misses Mom, Meets Her Pig Bro in a Foreign City** (0:39, 2026-12-15) — https://www.youtube.com/watch?v=KOjGd4eloY8
+  Far from home and missing her mom, little Hitomi meets Grön in a foreign city.
+- **Pizza Party — Can Pig Win the Baking Contest?** (2:17, 2026-12-14) — https://www.youtube.com/watch?v=jLKTx9pjYbY
+  Grön enters a baking contest for a village pizza party.
+- **The Big Climb — Cute Hedgey Hog Climbs a Big Tree with Mama** (0:47, 2026-12-13) — https://www.youtube.com/watch?v=NgoQUeC3j8Y
+  Hitomi climbs a big tree with Hedgey Mama, and Grön catches her falling flower in his beret.
+- **Opening Song** (0:24, 2026-12-12) — https://www.youtube.com/watch?v=mYKIVkXSVzg
+  The opening theme song of Hedgehog and Pig Friends™.
+
+## Official Merchandise Catalog (store.hedgehogandpigfriends.com)
+- Hedgehog and Pig Massage Original Art Canvas Tote Bag: https://store.hedgehogandpigfriends.com/products/hedgehog-and-pig-massage-original-art-canvas-tote-bag-hedgehog-and-pig-friends%E2%84%A2
+- Big Feelings Jar Ceramic Mug (11oz): https://store.hedgehogandpigfriends.com/products/big-feelings-jar-ceramic-mug-11oz-hedgehog-and-pig-friends%E2%84%A2
+- Bread Club Unisex Sweatshirt: https://store.hedgehogandpigfriends.com/products/bread-club-unisex-sweatshirt-hedgehog-and-pig-friends%E2%84%A2
+- Sleepy Fishing Pig Acrylic Keychain: https://store.hedgehogandpigfriends.com/products/sleepy-fishing-pig-acrylic-keychain-hedgehog-and-pig-friends%E2%84%A2
+- Shoe Shop Original Art Canvas Tote Bag: https://store.hedgehogandpigfriends.com/products/shoe-shop-original-art-canvas-tote-bag-hedgehog-and-pig-friends%E2%84%A2
+- Hedgehog and Pig Massage Ceramic Mug (11oz): https://store.hedgehogandpigfriends.com/products/hedgehog-and-pig-massage-ceramic-mug-11oz-hedgehog-and-pig-friends%E2%84%A2
+- Flipside Cast Poster Original Art Canvas Tote Bag: https://store.hedgehogandpigfriends.com/products/flipside-cast-poster-original-art-canvas-tote-bag-hedgehog-and-pig-friends%E2%84%A2
+- Sleepy Fishing Pig Unisex T-Shirt: https://store.hedgehogandpigfriends.com/products/sleepy-fishing-pig-unisex-t-shirt-hedgehog-and-pig-friends
+- Big Feelings Jar Canvas Tote Bag: https://store.hedgehogandpigfriends.com/products/big-feelings-jar-canvas-tote-bag-hedgehog-and-pig-friends%E2%84%A2
+- Bread Club Ceramic Mug (11oz): https://store.hedgehogandpigfriends.com/products/bread-club-ceramic-mug-11oz-hedgehog-and-pig-friends
+- Hedgehog and Pig Massage Acrylic Keychain: https://store.hedgehogandpigfriends.com/products/hedgehog-and-pig-massage-acrylic-keychain-hedgehog-and-pig-friends%E2%84%A2
+- Sleepy Fishing Pig Ceramic Mug (11oz): https://store.hedgehogandpigfriends.com/products/sleepy-fishing-pig-ceramic-mug-11oz-hedgehog-and-pig-friends%E2%84%A2
+- Hitomi with Butterfly Acrylic Keychain: https://store.hedgehogandpigfriends.com/products/hitomi-with-butterfly-acrylic-keychain-hedgehog-and-pig-friends%E2%84%A2
+- Pig with Jar Acrylic Keychain: https://store.hedgehogandpigfriends.com/products/pig-with-jar-acrylic-keychain-hedgehog-and-pig-friends%E2%84%A2
+- Hedgehog and Pig Massage Unisex T-Shirt: https://store.hedgehogandpigfriends.com/products/hedgehog-and-pig-massage-unisex-t-shirt-hedgehog-and-pig-friends%E2%84%A2
+- Hitomi & Bread Bag Acrylic Keychain: https://store.hedgehogandpigfriends.com/products/hitomi-bread-bag-acrylic-keychain-hedgehog-and-pig-friends%E2%84%A2
+- Skateboard & Rollerskates Comic Strip Canvas Tote Bag: https://store.hedgehogandpigfriends.com/products/skateboard-rollerskates-comic-strip-canvas-tote-bag-hedgehog-and-pig-friends%E2%84%A2
+- First Title Drawing Original Art Canvas Tote Bag: https://store.hedgehogandpigfriends.com/products/first-title-drawing-original-art-canvas-tote-bag-hedgehog-and-pig-friends%E2%84%A2
+- Pig & Sleeping Hitomi Original Art Canvas Tote Bag: https://store.hedgehogandpigfriends.com/products/pig-sleeping-hitomi-original-art-canvas-tote-bag-hedgehog-and-pig-friends%E2%84%A2
+- Bakery Watercolor Kiss-Cut Sticker: https://store.hedgehogandpigfriends.com/products/bakery-watercolor-kiss-cut-sticker-hedgehog-and-pig-friends%E2%84%A2
+- Sleepy Fishing Pig Kiss-Cut Sticker: https://store.hedgehogandpigfriends.com/products/sleepy-fishing-pig-kiss-cut-sticker-hedgehog-and-pig-friends%E2%84%A2
+- Hitomi & Bread Bag Kiss-Cut Sticker: https://store.hedgehogandpigfriends.com/products/hitomi-bread-bag-kiss-cut-sticker-hedgehog-and-pig-friends%E2%84%A2
+- Bread Club Kiss-Cut Sticker: https://store.hedgehogandpigfriends.com/products/bread-club-kiss-cut-sticker-hedgehog-and-pig-friends%E2%84%A2
+- Bakery Watercolor Ceramic Mug (11oz): https://store.hedgehogandpigfriends.com/products/bakery-watercolor-ceramic-mug-11oz-hedgehog-and-pig-friends%E2%84%A2
+- Hitomi & Bread Bag Ceramic Mug (11oz): https://store.hedgehogandpigfriends.com/products/hitomi-bread-bag-ceramic-mug-11oz-hedgehog-and-pig-friends%E2%84%A2
+- Bakery Watercolor Original Art Canvas Tote Bag: https://store.hedgehogandpigfriends.com/products/bakery-watercolor-original-art-canvas-tote-bag-hedgehog-and-pig-friends%E2%84%A2
+- Hitomi & Bread Bag Unisex T-Shirt: https://store.hedgehogandpigfriends.com/products/hitomi-bread-bag-unisex-t-shirt-hedgehog-and-pig-friends
+- Bread Club Unisex T-Shirt: https://store.hedgehogandpigfriends.com/products/bread-club-unisex-t-shirt-hedgehog-and-pig-friends
+- Bread Club Canvas Tote Bag: https://store.hedgehogandpigfriends.com/products/bread-club-canvas-tote-bag-hedgehog-and-pig-friends

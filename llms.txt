@@ -1,0 +1,23 @@
+# Hedgehog and Pig Friends™
+
+> Hand-drawn crayon and watercolor animated series, interactive Hedgey Hog Village website, official merchandise shop, and Flipside turn-based tactics game created by Pandu Sastrowardoyo. Starring Hitomi the Hedgey Hog and Grön the Rogue Pig in the world of Storybook.
+
+## Pages on hedgehogandpigfriends.com
+- [Hedgey Hog Village (Interactive Map)](https://hedgehogandpigfriends.com/): Pannable illustrated village with Hitomi’s cottage, the Village shop, the Official Game cube, and episode pins.
+- [Text-Only Guide & Full Directory](https://hedgehogandpigfriends.com/about.html): Complete semantic HTML version readable without graphics or JavaScript (ideal for CLI browsers like lynx/links and crawlers).
+- [Full Context for AI Agents (llms-full.txt)](https://hedgehogandpigfriends.com/llms-full.txt): Complete episode list with descriptions, Flipside story and rules, and merchandise catalog.
+
+## Official Properties
+- [YouTube Channel (@HedgehogAndPigFriends)](https://www.youtube.com/@HedgehogAndPigFriends): Animated episodes, songs, behind-the-scenes, and 3-hour sleep music.
+- [Official Merch Shop](https://store.hedgehogandpigfriends.com/): Original illustrated art canvas tote bags, ceramic mugs, acrylic keychains, stickers, sweatshirts, and t-shirts.
+- [Flipside Web Game — Classic](https://game.hedgehogandpigfriends.com/): Play the 2D turn-based tactics game in your browser.
+- [Flipside: Cubewalker — 3D Web Game](https://game.hedgehogandpigfriends.com/cubewalker/): 3D cube-face turn-based tactics in your browser.
+- [Flipside on Google Play (Android)](https://play.google.com/store/apps/details?id=ai.agent1c.flipside): Official Android version — totally free, no ads, and includes a story starring Hitomi the Hedgey Hog and Grön the Rogue Pig.
+- [GIPHY](https://giphy.com/hedgehogandpigfriends): Official GIFs and stickers.
+
+## Key Facts
+- **Brand**: Hedgehog and Pig Friends™ (always spelled with "and", never "&").
+- **Creator**: Pandu Sastrowardoyo (Decentricity).
+- **Main Characters**: Hitomi the Hedgey Hog and Grön the Rogue Pig (a French pig).
+- **Flipside Game Authors**: Decentricity (Pandu Sastrowardoyo) and Jean-Daniel Gauthier.
+- **Contact**: hello@hedgehogandpigfriends.com
