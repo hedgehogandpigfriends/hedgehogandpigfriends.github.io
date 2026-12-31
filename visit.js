@@ -2,7 +2,7 @@
 const destinations = [
  {name:'Hitomi’s cottage',label:'Hitomi’s',x:21,y:76,roof:'#ff9498',wall:'#fff8df',door:'#88d7b1'},
  {name:'Village shop',label:'Shop',x:75,y:84,roof:'#73d6bc',wall:'#fff4cc',door:'#f58968',shop:true},
- {name:'Flipside game',label:'Flipside',x:86.5,y:40,game:true}
+ {name:'Flipside game',label:'Official Game',x:86.5,y:40,game:true}
 ]
 function drawing({label,roof,wall,door,shop}){
  const windowAt=x=>`<g transform="translate(${x} 100)">
@@ -40,9 +40,9 @@ let visit=null
 for(const dest of destinations){
  const house=place('button',dest.game?'building cube':'building',dest.x,dest.y)
  house.ariaLabel='Visit '+dest.name
- house.innerHTML=dest.game?'<img src="flipside-cube.webp" alt=""><span class="cube-label">Flipside</span>':drawing(dest)
+ house.innerHTML=dest.game?'<img src="flipside-cube.webp" alt=""><span class="cube-label">Official Game</span>':drawing(dest)
  const shortcut=document.createElement('button')
- shortcut.textContent=dest.shop?'Shop':dest.game?'Flipside':'Hitomi’s cottage'
+ shortcut.textContent=dest.shop?'Shop':dest.game?'Official Game':'Hitomi’s cottage'
  $('#places').append(shortcut)
  house.onclick=shortcut.onclick=()=>{
   if(visit)return
