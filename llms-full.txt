@@ -32,7 +32,7 @@
   - Web (Classic 2D): https://game.hedgehogandpigfriends.com/
   - Web (3D Cubewalker): https://game.hedgehogandpigfriends.com/cubewalker/
   - Android (Google Play): https://play.google.com/store/apps/details?id=ai.agent1c.flipside — totally free, no ads, no data collected, and includes a story!
-- **Story**: Under Storybook rules, no one dies — they just get flipped. Hitomi the Hedgey Hog, a pocket-sized wizard wearing a magic hat called the Flipper, is searching for her mom after she was flipped to The Red. She teams up with her best fren, Grön the Rogue Pig, to flip Red-corrupted characters back to normal.
+- **Story**: In Flipside, Hitomi the Hedgey Hog loses her mom, Hedgey Mama, to a magical artefact that flips characters to your side. Hedgey Mama has turned evil. She is a wizard (in this world, wizards can be male or female), which is why the Big Bad recruited her. Hitomi finds Hedgey Mama’s wizard hat, puts it on, and becomes Hedgey Wizard, the pink hedgehog with the wizard hat. The hat lets her “flip” characters to her side and recruit them into her party. Grön the Pig, the rogue pig, is flipped to Hitomi’s side; then Baryo (Lil Boar) joins, and others join after him. Units can be flipped back and forth many times in one game. It’s a kid-friendly adventure: no one ever dies, they just get flipped. The whole game is about Hitomi trying to find her mom and flip her back.
 - **How to Play**:
   - Goal: Flip every unit to blue (CPU is red). Beat a level when everyone belongs to one side; the dungeon expands with more enemies on the next level.
   - Tap a unit, then tap a highlighted tile or target to move or attack. Units block movement and line of sight. Step on inkwells to heal.
