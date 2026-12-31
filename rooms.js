@@ -19,9 +19,10 @@ const ink=[
 ]
 function furnish(dest){
  const interior=document.createElement('div')
- interior.className='interior '+(dest.shop?'boutique':'cottage')
+ interior.className='interior '+(dest.shop?'boutique':dest.game?'arcade':'cottage')
  stage.prepend(interior)
  if(dest.shop)displayShop(interior)
+ else if(dest.game)displayGame(interior)
  else areas.forEach(([name,tip,action],j)=>{
   const button=document.createElement('button')
   button.className='area area'+j
@@ -174,4 +175,16 @@ async function displayShop(el){
  el.querySelector('.till button').onclick=()=>turn(-1)
  el.querySelector('.till button:last-child').onclick=()=>turn(1)
  turn(0)
+}
+
+function displayGame(el){
+ el.innerHTML=`<div class="game-room">
+  <img src="flipside-cube.webp" alt="Flipside Cubewalker cube" class="game-cube">
+  <h3>Flipside</h3>
+  <p>Flipside — a Hedgehog and Pig Friends™ game: flip your enemies into frens!</p>
+  <div class="game-links">
+   <a class="game-primary" href="https://play.google.com/store/apps/details?id=ai.agent1c.flipside" target="_blank" rel="noopener noreferrer">Free on Google Play ↗</a>
+   <a class="game-secondary" href="https://decentricity.itch.io/flipside" target="_blank" rel="noopener noreferrer">Play in your browser ↗</a>
+  </div>
+ </div>`
 }

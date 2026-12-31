@@ -66,3 +66,23 @@
 .paints button{width:clamp(30px,10vw,44px);height:auto;aspect-ratio:1;font-size:14px;border-width:2px}
 .paints [aria-pressed=true]{outline:3px solid #5474cc;outline-offset:3px}
 @media(max-aspect-ratio:4/5){.stage{aspect-ratio:1/1.1}.stage .area:not(.area0,.area5){flex-direction:column;gap:0}.stage .area svg{height:53%}.area span{text-align:center}.area small{font-size:12px}.area5 svg{display:none}.stage .friend{width:18%;height:18cqw}.shelves a{font-size:12px}}
+
+.building.cube{width:13.5%;aspect-ratio:312/268;background:transparent;border:0;box-shadow:none;border-radius:0;overflow:visible}
+.building.cube img{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none;filter:drop-shadow(0 10px 8px #43202438);animation:floatCube 3.6s ease-in-out infinite}
+.building.cube .cube-label{position:absolute;left:50%;bottom:-14%;translate:-50% 0;font:bold clamp(12px,1.25vw,21px) Fredoka,sans-serif;color:#fffbea;-webkit-text-stroke:.22em #402c40;paint-order:stroke fill;letter-spacing:.5px;white-space:nowrap;pointer-events:none;filter:drop-shadow(0 2px #402c4055)}
+.building.cube:hover,.building.cube:focus-visible{scale:1.09;z-index:4}
+@keyframes floatCube{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-8px) rotate(1deg)}}
+@media(prefers-reduced-motion:reduce){.building.cube img{animation:none}}
+.arcade{background:linear-gradient(#c6eefc 0%,#e9f8ff 52%,#e4f2be 100%)}
+.game-room{position:absolute;inset:3% 5% 24%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:1.8cqw}
+.game-cube{width:34%;max-height:42%;object-fit:contain;filter:drop-shadow(0 1.2cqw 1cqw #43202438);animation:floatCube 3.6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.game-cube{animation:none}}
+.game-room h3{margin:0;font-size:clamp(20px,5.2cqw,42px);line-height:1;color:#ff736d;-webkit-text-stroke:.12em #402c40;paint-order:stroke fill}
+.game-room p{margin:0;max-width:86%;font-size:clamp(13px,2.8cqw,22px);line-height:1.28;color:#402c40}
+.game-links{display:flex;flex-wrap:wrap;justify-content:center;gap:2cqw;margin-top:.8cqw}
+.game-links a{margin:0;padding:1.4cqw 3.4cqw;border-radius:40px;border:.5cqw solid #402c40;box-shadow:0 .6cqw #402c40;font-size:clamp(13px,2.7cqw,21px);font-weight:600;transition:scale .15s}
+.game-links a:hover{scale:1.05}
+.game-links .game-primary{background:#62d4c2;color:#402c40}
+.game-links .game-secondary{background:#ffdf75;color:#402c40}
+@media(max-aspect-ratio:4/5){.game-room{inset:4% 5% 26%;gap:2.8cqw}.game-cube{width:46%}.game-room p{max-width:94%}}
+.stage.instant .friend{animation-delay:.2s}

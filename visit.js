@@ -1,7 +1,8 @@
 // Shared elevation keeps the opening door, threshold and floor aligned.
 const destinations = [
  {name:'Hitomi’s cottage',label:'Hitomi’s',x:21,y:76,roof:'#ff9498',wall:'#fff8df',door:'#88d7b1'},
- {name:'Village shop',label:'Shop',x:75,y:84,roof:'#73d6bc',wall:'#fff4cc',door:'#f58968',shop:true}
+ {name:'Village shop',label:'Shop',x:75,y:84,roof:'#73d6bc',wall:'#fff4cc',door:'#f58968',shop:true},
+ {name:'Flipside game',label:'Flipside',x:86.5,y:40,game:true}
 ]
 function drawing({label,roof,wall,door,shop}){
  const windowAt=x=>`<g transform="translate(${x} 100)">
@@ -37,11 +38,11 @@ document.body.insertAdjacentHTML('beforeend',`
 const room=$('#room'),stage=$('.stage')
 let visit=null
 for(const dest of destinations){
- const house=place('button','building',dest.x,dest.y)
+ const house=place('button',dest.game?'building cube':'building',dest.x,dest.y)
  house.ariaLabel='Visit '+dest.name
- house.innerHTML=drawing(dest)
+ house.innerHTML=dest.game?'<img src="flipside-cube.webp" alt=""><span class="cube-label">Flipside</span>':drawing(dest)
  const shortcut=document.createElement('button')
- shortcut.textContent=dest.shop?'Shop':'Hitomi’s cottage'
+ shortcut.textContent=dest.shop?'Shop':dest.game?'Flipside':'Hitomi’s cottage'
  $('#places').append(shortcut)
  house.onclick=shortcut.onclick=()=>{
   if(visit)return
@@ -58,6 +59,13 @@ for(const dest of destinations){
     return {a,b,u,v,from,end:distance}
    })
   })
+  if(dest.game){
+   visit={dest,house,routes:[],start:performance.now(),x,y,zoom,inside:true}
+   document.body.classList.add('travelling')
+   $('main').inert=true
+   openGameRoom(dest,house)
+   return
+  }
   if(dest.shop&&!inventory){inventory=featured().catch(()=>null)}
   visit={dest,house,routes,start:performance.now(),x,y,zoom}
   document.body.classList.add('travelling')
@@ -126,6 +134,7 @@ function leave(){
  if(!visit)return
  const v=visit
  visit=null
+ stage.classList.remove('instant')
  stage.replaceChildren()
  v.house.classList.remove('enter')
  document.body.classList.remove('travelling')
@@ -138,8 +147,9 @@ function returnToMap(){
  if(paused){room.close();return}
  visit.closing=true
  const a=visit.house.getBoundingClientRect(),b=stage.getBoundingClientRect()
- stage.querySelector('.front').animate([{transform:'rotateY(-112deg)',opacity:0},{transform:'none',opacity:1}],{duration:300,fill:'forwards'})
- stage.animate([{transform:'none'},{transform:`translate(${a.x+a.width/2-b.x-b.width/2}px,${a.y+a.height/2-b.y-b.height/2}px) scale(${a.width/b.width})`}],{delay:300,duration:330,fill:'forwards'}).onfinish=()=>{
+ const front=stage.querySelector('.front')
+ if(front)front.animate([{transform:'rotateY(-112deg)',opacity:0},{transform:'none',opacity:1}],{duration:300,fill:'forwards'})
+ stage.animate([{transform:'none'},{transform:`translate(${a.x+a.width/2-b.x-b.width/2}px,${a.y+a.height/2-b.y-b.height/2}px) scale(${a.width/b.width})`}],{delay:front?300:0,duration:330,fill:'forwards'}).onfinish=()=>{
   room.close()
   stage.getAnimations().forEach(a=>a.cancel())
  }
@@ -149,3 +159,29 @@ room.onclose=leave
 room.onclick=e=>{if(e.target===room)returnToMap()}
 addEventListener('keydown',e=>{if(e.key==='Escape'&&visit&&!room.open)leave()})
 animate(0)
+
+function openGameRoom(dest,house){
+ stage.classList.add('instant')
+ stage.replaceChildren()
+ furnish(dest)
+ room.ariaLabel=dest.name
+ friends.forEach(({b},n)=>{
+  const copy=b.cloneNode(true)
+  copy.style.cssText='left:'+(n?58:41)+'%;top:97%'
+  copy.firstChild.style.backgroundPosition='0% '+200/7+'%'
+  copy.onclick=()=>{
+   stage.querySelectorAll('.talk').forEach(t=>t.remove())
+   const bubble=document.createElement('span')
+   bubble.className='talk'
+   bubble.textContent=['Flip them into frens!','My turn to roll!'][n]
+   copy.append(bubble)
+   setTimeout(()=>bubble.remove(),2300)
+  }
+  stage.append(copy)
+ })
+ room.showModal()
+ if(!paused){
+  const a=house.getBoundingClientRect(),b=stage.getBoundingClientRect()
+  stage.animate([{transform:`translate(${a.x+a.width/2-b.x-b.width/2}px,${a.y+a.height/2-b.y-b.height/2}px) scale(${a.width/b.width})`},{transform:'none'}],{duration:360,easing:'ease-in-out'})
+ }
+}
