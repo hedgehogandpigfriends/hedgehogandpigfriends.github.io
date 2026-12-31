@@ -184,7 +184,7 @@ function displayGame(el){
   <p>Flipside — a Hedgehog and Pig Friends™ game: flip your enemies into frens!</p>
   <div class="game-links">
    <a class="game-primary" href="https://play.google.com/store/apps/details?id=ai.agent1c.flipside" target="_blank" rel="noopener noreferrer">Free on Google Play ↗</a>
-   <a class="game-secondary" href="https://decentricity.itch.io/flipside" target="_blank" rel="noopener noreferrer">Play in your browser ↗</a>
+   <a class="game-secondary" href="https://game.hedgehogandpigfriends.com/" target="_blank" rel="noopener noreferrer">Play in your browser ↗</a>
   </div>
  </div>`
 }
