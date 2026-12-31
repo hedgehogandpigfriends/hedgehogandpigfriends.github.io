@@ -612,6 +612,26 @@ if(w>innerWidth+50)$('#hint').textContent='Swipe to explore • Tap a pin'
 </script>
 <script src="rooms.js?v=5"></script>
 <script src="visit.js?v=6"></script>
+<script>
+(() => {
+ const cube = document.querySelector('.building.cube')
+ const gameRoom = document.getElementById('room')
+ if (!cube || !gameRoom) return
+ const isGameLink = () => location.hash === '#game'
+ const followGameLink = () => {
+  if (isGameLink()) {
+   if (!document.querySelector('dialog[open]')) cube.click()
+  } else if (gameRoom.open && gameRoom.querySelector('.game-room')) {
+   gameRoom.close()
+  }
+ }
+ gameRoom.addEventListener('close', () => {
+  if (isGameLink()) history.replaceState(history.state, '', location.pathname + location.search)
+ })
+ window.addEventListener('hashchange', followGameLink)
+ followGameLink()
+})()
+</script>
 </body>
 </html>
 <!--
